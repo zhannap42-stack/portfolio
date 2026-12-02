@@ -7,22 +7,28 @@
   <meta name="theme-color" content="#ececef">
   <title>Редизайн формы бронирования — Жанна Поломкина</title>
   <link rel="stylesheet" href="case-styles.css">
-  <link rel="icon" type="image/svg+xml" href="home-favicon.svg?v=jv">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&amp;display=swap">
+  <link rel="stylesheet" href="case-nav.css?v=20261202-fonts">
+  <script src="case-nav.js" defer></script>
 </head>
 <body class="project-page">
-  <header class="project-nav page">
-    <a class="project-back" href="index.html#booking-case">
-      <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M7.52271 11.0208H15.4004C15.9527 11.0208 16.4004 10.5731 16.4004 10.0208V9.97916C16.4004 9.42688 15.9527 8.97916 15.4004 8.97916H7.52271L10.744 5.75773C11.1345 5.3672 11.1345 4.73405 10.744 4.34353L10.7071 4.30669C10.3166 3.91616 9.68342 3.91616 9.29289 4.30669L3.59958 10L9.29289 15.6933C9.68342 16.0838 10.3166 16.0838 10.7071 15.6933L10.744 15.6565C11.1345 15.2659 11.1345 14.6328 10.744 14.2423L7.52271 11.0208Z" fill="currentColor"/></svg>
-      Ко всем проектам
-    </a>
-  </header>
+  <div class="case-header-wrap">
+    <header class="case-header">
+      <a class="case-home" href="index.html#booking-case"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7M5 12h14"/></svg><span>Ко всем проектам</span></a>
+      <nav class="case-sections" aria-label="Разделы кейса"><a href="#task" data-case-anchor>Задача</a><a href="#research" data-case-anchor>Исследование</a><a href="#testing" data-case-anchor>Тестирование</a><a href="#solution" data-case-anchor>Решение</a><a href="#results" data-case-anchor>Результаты</a></nav>
+      <button class="case-menu-button" type="button" aria-label="Открыть разделы кейса" aria-expanded="false" aria-controls="case-mobile-nav"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span>Разделы</span></button>
+      <nav class="case-mobile-sections" id="case-mobile-nav" aria-label="Разделы кейса на мобильном" hidden><a href="#task" data-case-anchor>Задача</a><a href="#research" data-case-anchor>Исследование</a><a href="#testing" data-case-anchor>Тестирование</a><a href="#solution" data-case-anchor>Решение</a><a href="#results" data-case-anchor>Результаты</a></nav>
+    </header>
+  </div>
 
   <main class="page" aria-labelledby="booking-title">
     <h1 class="project-block" id="booking-title"><img draggable="false" src="assets--booking--01.webp" width="2371" height="587" alt="Редизайн формы бронирования. B2C, Booking, Redesign, 2025–2026."></h1>
-    <img draggable="false" class="project-block" src="assets--booking--02.webp" width="2371" height="1655" alt="Обзор проекта. Упрощён выбор номера, тарифа и услуг. A/B-тест компонента цены на 370 000 сессий показал рост конверсии в чекаут на 10,7% на мобильных и на 4,9% на десктопе.">
-    <img draggable="false" class="project-block" src="assets--booking--03.webp" width="2371" height="3166" alt="Проблемы, задачи и моя роль. Перегруженные карточки и лишние шаги затрудняли выбор. В роли ведущего продуктового дизайнера я объединила выбор номера и тарифа на одном экране." loading="lazy" decoding="async">
-    <img draggable="false" class="project-block" src="assets--booking--04.webp" width="2371" height="3891" alt="Исследования. Аудит старого интерфейса и глубинные интервью показали, что гостям сложно сравнивать предложения и понимать итоговую стоимость и условия до оплаты." loading="lazy" decoding="async">
-    <img draggable="false" class="project-block" src="assets--booking--05.webp" width="2371" height="1180" alt="A/B-тест компонента цены. Гипотеза: если сделать самую низкую цену заметнее, гости быстрее поймут выгоду и перейдут к бронированию." loading="lazy" decoding="async">
+    <img draggable="false" class="project-block" src="assets--booking--02.webp?v=20261202" width="2371" height="1655" alt="Упростила выбор номеров и тарифов, сделала условия бронирования понятнее и проверила изменения через исследования и A/B-тесты. Переходы в чекаут +10,7%, переходы к оплате +3,8%. Экраны на компьютере и телефоне.">
+    <img id="task" draggable="false" class="project-block" src="assets--booking--03.webp" width="2371" height="3166" alt="Проблемы, задачи и моя роль. Перегруженные карточки и лишние шаги затрудняли выбор. В роли ведущего продуктового дизайнера я объединила выбор номера и тарифа на одном экране." loading="lazy" decoding="async">
+    <img id="research" draggable="false" class="project-block" src="assets--booking--04.webp" width="2371" height="3891" alt="Исследования. Аудит старого интерфейса и глубинные интервью показали, что гостям сложно сравнивать предложения и понимать итоговую стоимость и условия до оплаты." loading="lazy" decoding="async">
+    <img id="testing" draggable="false" class="project-block" src="assets--booking--05.webp" width="2371" height="1180" alt="A/B-тест компонента цены. Гипотеза: если сделать самую низкую цену заметнее, гости быстрее поймут выгоду и перейдут к бронированию." loading="lazy" decoding="async">
     <img draggable="false" class="project-block" src="assets--booking--06.webp" width="2371" height="1090" alt="Результаты теста цены на 370 000 сессий. На мобильных конверсия в чекаут выросла на 10,7%, в оплату — на 3,8%, в регистрацию — на 2,9%. На десктопе рост составил 4,9% для чекаута и 2,9% для регистрации. Сравнение интерфейсов до и после." loading="lazy" decoding="async">
     <img draggable="false" class="project-block" src="assets--booking--07.webp" width="2371" height="565" alt="Исследование тарифов." loading="lazy" decoding="async">
     <img draggable="false" class="project-block" src="assets--booking--08.webp" width="2371" height="2107" alt="Юзабилити-тестирование тарифов. Главные трудности: условия оплаты (71%), разница в цене (46%) и условия отмены (33%). Проверили гипотезы об иконках и упрощении текста на 50 респондентах." loading="lazy" decoding="async">
@@ -30,14 +36,14 @@
     <img draggable="false" class="project-block" src="assets--booking--10.webp" width="2371" height="1916" alt="Тест текстов. После упрощения описаний 90% респондентов правильно определили, что завтрак включён в стоимость. Сравнение контрольного и тестового вариантов." loading="lazy" decoding="async">
     <img draggable="false" class="project-block" src="assets--booking--11.webp" width="2371" height="1180" alt="A/B-тест горизонтального скролла. Гипотеза: карусель с параметрами, выровненными по строкам, упростит сравнение тарифов." loading="lazy" decoding="async">
     <img draggable="false" class="project-block" src="assets--booking--12.webp" width="2371" height="1500" alt="Результат теста горизонтального скролла. Конверсия в чекаут выросла на 8%, время выбора тарифа сократилось с 37 до 32 секунд." loading="lazy" decoding="async">
-    <img draggable="false" class="project-block" src="assets--booking--13.webp" width="2371" height="410" alt="Решение." loading="lazy" decoding="async">
+    <img id="solution" draggable="false" class="project-block" src="assets--booking--13.webp" width="2371" height="410" alt="Решение." loading="lazy" decoding="async">
     <img draggable="false" class="project-block" src="assets--booking--14.webp" width="2371" height="1657" alt="Отображение номеров до редизайна. Список номеров и отдельное модальное окно с описанием номера." loading="lazy" decoding="async">
     <img draggable="false" class="project-block" src="assets--booking--15.webp" width="2371" height="2766" alt="Отображение номеров после редизайна. Список помогает сравнить описания и удобства, а плитка даёт компактный обзор ключевых параметров." loading="lazy" decoding="async">
     <img draggable="false" class="project-block" src="assets--booking--16.webp" width="2371" height="2530" alt="Выбор тарифа после редизайна. Описание номера, услуги и тарифы с ценами объединены на одном экране. Примеры для компьютера и телефона." loading="lazy" decoding="async">
     <img draggable="false" class="project-block" src="assets--booking--17.webp" width="2371" height="1249" alt="Компонент цены до и после редизайна. Самая низкая цена выделена размером и цветом, скидки оформлены единообразно." loading="lazy" decoding="async">
     <img draggable="false" class="project-block" src="assets--booking--18.webp" width="2371" height="2267" alt="Отображение тарифов до и после редизайна. Добавлены фильтры, вертикальные карточки для сравнения, иконки питания и более понятные условия предоплаты и отмены." loading="lazy" decoding="async">
     <img draggable="false" class="project-block" src="assets--booking--19.webp" width="2371" height="2421" alt="Выбор услуг и корзина до и после редизайна. Карточки услуг упрощены, второстепенные кнопки приглушены, основное действие выделено в корзине." loading="lazy" decoding="async">
-    <img draggable="false" class="project-block" src="assets--booking--20.webp" width="2371" height="1022" alt="Итоговые показатели. Конверсия в чекаут выросла на 11%, в оплату — на 4%, скорость поиска тарифа — на 20%." loading="lazy" decoding="async">
+    <img id="results" draggable="false" class="project-block" src="assets--booking--20.webp" width="2371" height="1022" alt="Итоговые показатели. Конверсия в чекаут выросла на 11%, в оплату — на 4%, скорость поиска тарифа — на 20%." loading="lazy" decoding="async">
     <img draggable="false" class="project-block" src="assets--booking--21.webp" width="2371" height="3395" alt="Сценарий бронирования на компьютере: выбор дат, номера, тарифа и дополнительных услуг." loading="lazy" decoding="async">
     <img draggable="false" class="project-block" src="assets--booking--22.webp" width="2371" height="1578" alt="Сценарий бронирования на телефоне: список номеров, детали номера, тарифы и выбор услуг с итоговой стоимостью." loading="lazy" decoding="async">
   </main>

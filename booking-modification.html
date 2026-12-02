@@ -7,34 +7,41 @@
   <meta name="theme-color" content="#ecebf0">
   <title>Модификация бронирования — Жанна Поломкина</title>
   <link rel="stylesheet" href="case-styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&amp;display=swap">
+  <link rel="stylesheet" href="case-nav.css?v=20261202-fonts">
+  <script src="case-nav.js" defer></script>
 </head>
 <body class="project-page project-page-modification">
-  <header class="project-nav page">
-    <a class="project-back" href="index.html#modification-case">
-      <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M7.52271 11.0208H15.4004C15.9527 11.0208 16.4004 10.5731 16.4004 10.0208V9.97916C16.4004 9.42688 15.9527 8.97916 15.4004 8.97916H7.52271L10.744 5.75773C11.1345 5.3672 11.1345 4.73405 10.744 4.34353L10.7071 4.30669C10.3166 3.91616 9.68342 3.91616 9.29289 4.30669L3.59958 10L9.29289 15.6933C9.68342 16.0838 10.3166 16.0838 10.7071 15.6933L10.744 15.6565C11.1345 15.2659 11.1345 14.6328 10.744 14.2423L7.52271 11.0208Z" fill="currentColor"/></svg>
-      Ко всем проектам
-    </a>
-  </header>
+  <div class="case-header-wrap">
+    <header class="case-header">
+      <a class="case-home" href="index.html#modification-case"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7M5 12h14"/></svg><span>Ко всем проектам</span></a>
+      <nav class="case-sections" aria-label="Разделы кейса"><a href="#task" data-case-anchor>Задача</a><a href="#research" data-case-anchor>Исследование</a><a href="#iterations" data-case-anchor>Итерации</a><a href="#solution" data-case-anchor>Решение</a><a href="#results" data-case-anchor>Результаты</a></nav>
+      <button class="case-menu-button" type="button" aria-label="Открыть разделы кейса" aria-expanded="false" aria-controls="case-mobile-nav"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span>Разделы</span></button>
+      <nav class="case-mobile-sections" id="case-mobile-nav" aria-label="Разделы кейса на мобильном" hidden><a href="#task" data-case-anchor>Задача</a><a href="#research" data-case-anchor>Исследование</a><a href="#iterations" data-case-anchor>Итерации</a><a href="#solution" data-case-anchor>Решение</a><a href="#results" data-case-anchor>Результаты</a></nav>
+    </header>
+  </div>
 
   <main class="page" aria-labelledby="modification-title">
     <h1 class="project-block" id="modification-title"><img draggable="false" src="assets--modification--01.webp" width="2371" height="2005" alt="Модификация бронирования. Редизайн управления существующей бронью. Перебронирований стало меньше на 24%, покупка дополнительных услуг выросла в три раза."></h1>
-    <img class="project-block" draggable="false" src="assets--modification--02.webp" width="2371" height="967" alt="Проблема: гостям было трудно найти нужный раздел и изменить бронь. 24% пользователей отменяли её и создавали новую." loading="lazy" decoding="async">
+    <img id="task" class="project-block" draggable="false" src="assets--modification--02.webp" width="2371" height="967" alt="Проблема: гостям было трудно найти нужный раздел и изменить бронь. 24% пользователей отменяли её и создавали новую." loading="lazy" decoding="async">
     <img class="project-block" draggable="false" src="assets--modification--03.webp" width="2371" height="1213" alt="Задача: сделать управление бронью самостоятельным. Ключевое решение — перестроить архитектуру страницы вокруг задач гостя." loading="lazy" decoding="async">
     <img class="project-block" draggable="false" src="assets--modification--04.webp" width="2371" height="1571" alt="Моя роль: продуктовый дизайнер. Вела исследование, проверку гипотез, проектирование для компьютера и телефона и дизайн-ревью." loading="lazy" decoding="async">
     <img class="project-block" draggable="false" src="assets--modification--05.webp" width="2371" height="1130" alt="Процесс работы: аудит, обращения в поддержку, интервью, гипотезы, макеты, UX-тестирование, разработка, A/B-эксперимент, анализ и масштабирование." loading="lazy" decoding="async">
-    <img class="project-block" draggable="false" src="assets--modification--06.webp" width="2371" height="2652" alt="Аудит интерфейса. На старой странице не было понятной навигации, связанные действия были разнесены, а отмена конкурировала с изменением брони." loading="lazy" decoding="async">
+    <img id="research" class="project-block" draggable="false" src="assets--modification--06.webp" width="2371" height="2652" alt="Аудит интерфейса. На старой странице не было понятной навигации, связанные действия были разнесены, а отмена конкурировала с изменением брони." loading="lazy" decoding="async">
     <img class="project-block" draggable="false" src="assets--modification--07.webp" width="2371" height="2141" alt="Исследования и гипотеза. Частые причины повторного бронирования — изменение дат (25%), номера (20%) и состава гостей (13%). Гипотеза — дать прямой доступ к этим действиям." loading="lazy" decoding="async">
     <img class="project-block" draggable="false" src="assets--modification--08.webp" width="2371" height="2310" alt="Решение: модульная архитектура с постоянным боковым меню и ключевой информацией о бронировании в шапке." loading="lazy" decoding="async">
-    <img class="project-block" draggable="false" src="assets--modification--09.webp" width="2371" height="2362" alt="Первая итерация. A/B-тест и юзабилити-тестирование показали смешанные результаты. Основные сценарии находили быстрее, но меню оставалось неочевидным." loading="lazy" decoding="async">
+    <img id="iterations" class="project-block" draggable="false" src="assets--modification--09.webp" width="2371" height="2362" alt="Первая итерация. A/B-тест и юзабилити-тестирование показали смешанные результаты. Основные сценарии находили быстрее, но меню оставалось неочевидным." loading="lazy" decoding="async">
     <img class="project-block" draggable="false" src="assets--modification--10.webp" width="2371" height="1041" alt="По результатам первой итерации меню перестроили вокруг частых задач, а ссылки из писем направили в нужные разделы." loading="lazy" decoding="async">
-    <img class="project-block" draggable="false" src="assets--modification--11.webp" width="2371" height="338" alt="Итоговое решение." loading="lazy" decoding="async">
+    <img id="solution" class="project-block" draggable="false" src="assets--modification--11.webp" width="2371" height="338" alt="Итоговое решение." loading="lazy" decoding="async">
     <img class="project-block" draggable="false" src="assets--modification--12.webp" width="2371" height="1578" alt="Навигация по задачам гостя: даты, номер и тариф, услуги, гости, отмена и стоимость. Сравнение до и после." loading="lazy" decoding="async">
     <img class="project-block" draggable="false" src="assets--modification--13.webp" width="2371" height="2412" alt="Прямые переходы из письма с подтверждением в нужный раздел бронирования." loading="lazy" decoding="async">
     <img class="project-block" draggable="false" src="assets--modification--14.webp" width="2371" height="2343" alt="Номер и тариф. Для смены номера добавили отдельный экран, где текущий номер служит точкой отсчёта для сравнения." loading="lazy" decoding="async">
     <img class="project-block" draggable="false" src="assets--modification--15.webp" width="2371" height="2352" alt="Выбор услуг. Каталог оформили карточками, а корзина показывает выбранные услуги и итоговую стоимость до подтверждения." loading="lazy" decoding="async">
     <img class="project-block" draggable="false" src="assets--modification--16.webp" width="2371" height="1818" alt="Контактное лицо и гости вынесены в отдельный раздел. Данные каждого гостя можно менять отдельно на компьютере и телефоне." loading="lazy" decoding="async">
     <img class="project-block" draggable="false" src="assets--modification--17.webp?v=20261201" width="2371" height="2792" alt="Отмена вынесена в отдельный раздел с условиями и последствиями. Во второй итерации добавили прямые ссылки из писем к нужным сценариям." loading="lazy" decoding="async">
-    <img class="project-block" draggable="false" src="assets--modification--18.webp" width="2371" height="1778" alt="Итоги: перебронирования −24%, отмены −8%, добавление услуг в три раза чаще, среднее количество услуг +12%, изменение контактных данных +22%. После четырёх недель A/B-теста решение развернули на весь трафик." loading="lazy" decoding="async">
+    <img id="results" class="project-block" draggable="false" src="assets--modification--18.webp" width="2371" height="1778" alt="Итоги: перебронирования −24%, отмены −8%, добавление услуг в три раза чаще, среднее количество услуг +12%, изменение контактных данных +22%. После четырёх недель A/B-теста решение развернули на весь трафик." loading="lazy" decoding="async">
     <img class="project-block" draggable="false" src="assets--modification--19.webp" width="2371" height="2400" alt="Финальные экраны на компьютере: даты проживания, номера и тарифы, дополнительные услуги." loading="lazy" decoding="async">
     <img class="project-block" draggable="false" src="assets--modification--20.webp" width="2371" height="2620" alt="Финальные мобильные экраны: номер и тариф, гости, даты проживания, отмена и меню." loading="lazy" decoding="async">
   </main>

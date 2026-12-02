@@ -1,12 +1,12 @@
 const menu = document.querySelector(".home-menu");
 const menuButton = menu.querySelector("button");
-const menuIcon = menuButton.querySelector("path");
+const menuIcon = menuButton.querySelector("svg");
 const navigation = menu.querySelector("nav");
 
 function setMenu(open) {
   menuButton.setAttribute("aria-expanded", String(open));
   navigation.hidden = !open;
-  menuIcon.setAttribute("d", open ? "M18 6 6 18M6 6l12 12" : "M4 6h16M4 12h16M4 18h16");
+  menuIcon.innerHTML = open ? "<path d=\"M18 6 6 18\"/><path d=\"m6 6 12 12\"/>" : "<line x1=\"4\" x2=\"20\" y1=\"12\" y2=\"12\"/><line x1=\"4\" x2=\"20\" y1=\"6\" y2=\"6\"/><line x1=\"4\" x2=\"20\" y1=\"18\" y2=\"18\"/>";
 }
 
 menuButton.addEventListener("click", () => setMenu(navigation.hidden));
@@ -43,3 +43,5 @@ if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: re
     observer.observe(element);
   }
 }
+
+for (const panel of document.querySelectorAll('.glass')) { panel.addEventListener('pointermove', e => { const r=panel.getBoundingClientRect(); panel.style.setProperty('--mx',`${e.clientX-r.left}px`); panel.style.setProperty('--my',`${e.clientY-r.top}px`); }); }
